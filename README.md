@@ -25,6 +25,17 @@ Amen. 🚀
 
 ## 📋 Quick Navigation
 
+### 📘 Book Companion: Agentic Architectural Patterns
+- [**Agentic Patterns Resource**](agentic-patterns/README.md) — Comprehensive companion to the Packt book *"Agentic Architectural Patterns for Building Multi-Agent Systems"*
+  - 16 chapter summaries with key concepts, diagrams, and code examples
+  - Runnable Python implementations (single agent + multi-agent loan processing)
+  - CrewAI & LangGraph framework examples
+  - Pattern reference cards and decision frameworks
+  - Curated papers, glossary, and resources
+  - 📘 [Get the Book (Packt)](https://Inkd.in/g3fRBsnR) · 🎟️ [RSVP Event](https://luma.com/jzp46kbo)
+
+---
+
 ### 🧩 Frameworks & Libraries
 - [**Core Machine Learning**](frameworks/core-ml.md) - PyTorch, JAX, TensorFlow, and fundamental math libraries.
 - [**LLM & Agent Frameworks**](frameworks/llm-agents.md) - LangChain, LlamaIndex, DSPy, LangGraph, AutoGen, CrewAI, PydanticAI.
