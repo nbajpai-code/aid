@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aid-toolkit"
+version = "1.0.0"
+description = "AI Developer Toolkit: Multi-Model LLM Router and OWASP Prompt/Tool Policy Guard"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+aid-cli = "aid_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["aid_toolkit*"]
