@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [1.1.0] - 2026-12-25
+
+### Added
+- **Prompt-Caching FinOps Token-Savings Estimator (`aid_toolkit/prompt_cache.py`, #8, #11):** Projects monthly LLM spend savings under prefix cache hit ratios and cached-input discounts.
+- **Offline JSON-Schema Structured Output Guard (`aid_toolkit/schema_guard.py`, #9, #12):** Validates agent JSON payloads against required keys, strict types (including bool vs int guards), enums, numeric bounds, and `additionalProperties`.
+
 ## [1.0.0] - 2026-12-25
 
 ### Added
